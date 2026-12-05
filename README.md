@@ -4,9 +4,6 @@ A beautiful, interactive, and playful website designed to ask that special someo
 
 This project combines modern web design aesthetics with fun interactive elements to create a memorable digital proposal.
 
-![Valentine Site Preview](https://via.placeholder.com/800x400?text=Valentine+Site+Preview)
-*(Note: Replace with actual screenshot after deployment)*
-
 ## ✨ Features
 
 ### 🎨 Visual Design
